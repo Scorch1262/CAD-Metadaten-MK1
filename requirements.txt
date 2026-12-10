@@ -1,0 +1,5 @@
+# Laufzeit-Pakete (gleiche Versionen im GitHub-Workflow und im Offline-Build-Kit)
+PySide6-Essentials==6.12.1
+numpy==2.4.6
+olefile==0.47
+rhino3dm==9.2.0

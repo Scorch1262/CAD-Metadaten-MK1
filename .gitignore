@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+build_tmp/
+dist/
+release/
+selbsttest_*.txt
+# Offline-Build-Kit (lokale Ergebnisse)
+offline_build_kit/offline_pakete/
+offline_build_kit/paketliste.txt
+offline_build_kit/venv/
+offline_build_kit/projekt/
+offline_build_kit/build_tmp/
+offline_build_kit/fertige_exe/
+offline_build_kit/*.zip
