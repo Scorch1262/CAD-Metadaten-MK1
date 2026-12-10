@@ -1,6 +1,6 @@
 # Offline-Build-Kit für CAD-Metadaten-MK1
 
-**Kit-Version 1.0.0** – passend zu CAD-Metadaten-MK1 v1.0.0
+**Kit-Version 1.0.0** – passend zu CAD-Metadaten-MK1 v1.0.1
 
 Mit diesem Kit baust du die `CAD-Metadaten-MK1.exe` auf einem Windows-10/11-PC **ohne Internet**.
 Ein Mac (oder Linux-Rechner) mit Internet lädt vorher alle Pakete herunter.
@@ -50,8 +50,8 @@ z. B. per USB-Stick. Dann `2_win10_pakete_installieren.bat` doppelklicken.
 Ergebnis:
 
 ```
-fertige_exe\CAD-Metadaten-MK1-v1.0.0-windows\CAD-Metadaten-MK1.exe
-fertige_exe\CAD-Metadaten-MK1-v1.0.0-windows.zip
+fertige_exe\CAD-Metadaten-MK1-v1.0.1-windows\CAD-Metadaten-MK1.exe
+fertige_exe\CAD-Metadaten-MK1-v1.0.1-windows.zip
 ```
 
 Die exe ist eine einzelne Datei und braucht keine Installation.

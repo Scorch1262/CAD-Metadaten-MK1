@@ -1,6 +1,6 @@
 # CAD-Metadaten-MK1
 
-**Version 1.0.0**
+**Version 1.0.1**
 
 Windows-Programm, das alle lesbaren Metadaten aus CAD-, CAM- und 3D-Dateien anzeigt: Ersteller, letzter Bearbeiter,
 Programm und Version, Zeitpunkte, Rechnername, Pfade und Benutzerkonten, Lizenzhinweise, Einheiten, Verläufe,
@@ -69,8 +69,8 @@ Bei jedem Push auf `main`/`master` (oder manuell über *Actions → Windows-exe 
 3. exe bauen (`build/CAD-Metadaten-MK1.spec`, eine einzelne Datei ohne Konsole, mit Symbol und Versionsangaben)
 4. Selbsttest der fertigen exe
 5. Release `v<Version>` anlegen bzw. aktualisieren mit
-   - `CAD-Metadaten-MK1-v1.0.0-windows.zip` (exe + Anleitung)
-   - `CAD-Metadaten-MK1-offline-build-kit-v1.0.0.zip`
+   - `CAD-Metadaten-MK1-v1.0.1-windows.zip` (exe + Anleitung)
+   - `CAD-Metadaten-MK1-offline-build-kit-v1.0.1.zip`
 
 Die Version steht in `metadaten/version.py`.
 
@@ -112,4 +112,5 @@ offline_build_kit/              Offline-Build-Kit
 
 ## Änderungen
 
+- **1.0.1** – Testdaten des Selbsttests und Screenshot vollständig mit erfundenen Werten
 - **1.0.0** – erste Version

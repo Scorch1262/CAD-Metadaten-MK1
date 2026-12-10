@@ -38,7 +38,7 @@ def creo(pfad: str):
              "ApplicationId", "nd_application_j03::Application_J03", "Name", "ApplicationInstanceId",
              "Time", "RevString", "UserName", "PTC", "Comment", "Hostname: 'PTC'", "Action",
              "StoredInMTM", "100", "MUSTER", "Rechnername: 'PC-01'", "OwnerIdx", "LastSaveIdx"]
-    eintraege = [(1558864298, -1, 10, 12), (1796503278, 15, 16, 17), (1796503496, 15, 16, 17)]
+    eintraege = [(1546300800, -1, 10, 12), (1767323045, 15, 16, 17), (1767323240, 15, 16, 17)]
     zahlen = [0, 1, len(eintraege)]
     tokens = [_psb_int(z) for z in zahlen]
     for zeit, rev, benutzer, kommentar in eintraege:
@@ -59,23 +59,23 @@ def creo(pfad: str):
         return bytes([sek, minute, stunde, tag, monat, jahr])
 
     status = b"\xe0\x00Sld_MdlStatus\x00\xe3"
-    status += b"\xe1MUSTER\x00\xe2" + zeit(18, 41, 20, 5, 11, 126) + b"\xe3100\x00" \
-        + b"Rechnername: 'PC-01'\x00Creo 11.0.0.0\x00(START_PART.PRT\x00TEST.PRT\x00"
-    status += b"\xe1MUSTER\x00\xe2" + zeit(37, 41, 20, 5, 11, 126) + "Skizze 1".encode() + b"\x00\xe2"
-    status += b"\xe1MUSTER\x00\xe2" + zeit(31, 42, 20, 5, 11, 126) + "Körper ID 50".encode() + b"\x00\xe2"
-    status += b"\xe1MUSTER\x00\xe2" + zeit(56, 44, 20, 5, 11, 126) + b"\xe3101\x00" \
-        + b"Rechnername: 'PC-01'\x00Creo 11.0.0.0\x00TEST.PRT\x00"
-    neutral = (b"\xe0\x00Sld_NeutPart\x00\xe3\xe3DESCRIPTION\x00\xe23Testwinkel\x00\xf6\x02"
+    status += b"\xe1MUSTER\x00\xe2" + zeit(5, 4, 3, 2, 0, 126) + b"\xe3100\x00" \
+        + b"Rechnername: 'PC-01'\x00Creo 99.0.0.0\x00(START_PART.PRT\x00TEST.PRT\x00"
+    status += b"\xe1MUSTER\x00\xe2" + zeit(30, 4, 3, 2, 0, 126) + "Skizze 1".encode() + b"\x00\xe2"
+    status += b"\xe1MUSTER\x00\xe2" + zeit(12, 5, 3, 2, 0, 126) + "Körper ID 50".encode() + b"\x00\xe2"
+    status += b"\xe1MUSTER\x00\xe2" + zeit(20, 7, 3, 2, 0, 126) + b"\xe3101\x00" \
+        + b"Rechnername: 'PC-01'\x00Creo 99.0.0.0\x00TEST.PRT\x00"
+    neutral = (b"\xe0\x00Sld_NeutPart\x00\xe3\xe3DESCRIPTION\x00\xe23Testteil\x00\xf6\x02"
                b"\xe3PTC_UNITS_LENGTH\x00\xe23mm\x00\xf6\x02"
                b"\xe0\nprincipal_sys_units\x00\xf2millimeter Kilogram Sec (mmKs)\x00")
     abschnitte = [("ND:0:PDMTrail_L03:1", b"#ND:0:PDMTrail_L03:1\n" + lzw.packen(psb), len(psb)),
                   ("MdlStatus", b"#MdlStatus\n" + status, len(status)),
                   ("NeuPrtSld", b"#NeuPrtSld\n" + neutral, len(neutral)),
                   ("THMB_IMG_MAIN", b"#THMB_IMG_MAIN\n" + JPG, len(JPG))]
-    kopf = ("#UGC:2 PART 2330 1960 803 1 1 15 4200 2024063 00000000 \\\n"
+    kopf = ("#UGC:2 PART 2330 1960 803 1 1 15 4200 2099001 00000000 \\\n"
             "#- VERS 0 0 \\\n#- MACH _Windows \\\n#- CMNM 00atest.prt \\\n"
-            "#- UOBJ_ID 1796503278 1521641304 1566479010 \\\n#-END_OF_UGC_HEADER\n"
-            "#Creo  TM  11.0  (c) 2026 by PTC Inc.  All Rights Reserved. 11.0.0.0\n").encode()
+            "#- UOBJ_ID 1767323045 1234567890 305419896 \\\n#-END_OF_UGC_HEADER\n"
+            "#Creo  TM  99.0  (c) 2026 by PTC Inc.  All Rights Reserved. 99.0.0.0\n").encode()
     toc_kopf = b"#UGC_TOC 2 32 81 17".ljust(80, b"#") + b"\n"
     toc_laenge = 81 * (len(abschnitte) + 1)
     pos = len(kopf) + len(toc_kopf) + toc_laenge

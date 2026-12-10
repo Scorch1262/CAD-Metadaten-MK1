@@ -282,7 +282,7 @@ def _speichervorgang(e):
             revision = re.sub(r"\D", "", t)
     if not (rechner or version):
         return None
-    # Namen wie '(INLBS...' haben ein Steuerzeichen davor -> bereinigen
+    # Namen mit vorangestelltem Steuerzeichen (z. B. '(VORLAGE.PRT') bereinigen
     sauber = []
     for name in modelle:
         if any(name != n and name.endswith(n) for n in modelle):

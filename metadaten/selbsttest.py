@@ -16,7 +16,7 @@ from .version import APP_NAME, APP_VERSION
 
 # erwartete Kernangaben je Testdatei
 ERWARTET = {
-    "test.prt.3": {"Ersteller": "MUSTER", "Rechner": "PC-01", "Titel": "Testwinkel", "_format": "Creo",
+    "test.prt.3": {"Ersteller": "MUSTER", "Rechner": "PC-01", "Titel": "Testteil", "_format": "Creo",
                    "_bilder": 1, "_tabellen": 3},
     "test.stp": {"Ersteller": "Max Muster", "Organisation": "Musterfirma", "Programm": "SolidWorks 2024",
                  "Titel": "Testteil über", "_format": "STEP"},
